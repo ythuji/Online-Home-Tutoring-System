@@ -1,0 +1,16 @@
+{
+  "java.home": "/Library/Java/JavaVirtualMachines/openjdk-25.jdk/Contents/Home",
+  "java.configuration.updateBuildConfiguration": "automatic",
+  "maven.executable.preferMavenFromPath": true,
+  "java.test.defaultConfig": "maven",
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "redhat.java",
+  "files.exclude": {
+    "**/.classpath": true,
+    "**/.project": true,
+    "**/.settings": true,
+    "**/.factorypath": true,
+    "**/target": false
+  },
+  "java.import.gradle.enabled": false
+}

@@ -1,0 +1,32 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug HomeTutor (Java)",
+      "type": "java",
+      "name": "Spring Boot App",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.tutorbooking.HomeTutorApplication",
+      "projectName": "hometutor-system",
+      "args": "",
+      "env": {
+        "JAVA_OPTS": "-Xmx1024m"
+      },
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Open Browser - HomeTutor",
+      "type": "chrome",
+      "request": "launch",
+      "url": "http://localhost:8081",
+      "webRoot": "${workspaceFolder}"
+    }
+  ],
+  "compounds": [
+    {
+      "name": "Debug + Browser",
+      "configurations": ["Debug HomeTutor (Java)", "Open Browser - HomeTutor"]
+    }
+  ]
+}

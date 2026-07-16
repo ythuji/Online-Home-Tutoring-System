@@ -1,0 +1,8 @@
+{
+  "recommendations": [
+    "vscjava.extension-pack-for-java",
+    "vmware.vscode-spring-boot",
+    "rangav.vscode-thunder-client",
+    "ms-vscode.makefile-tools"
+  ]
+}
